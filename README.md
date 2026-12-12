@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Sarthakgupta05/Leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Sarthakgupta05/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/Sarthakgupta05/Leetcode/tree/master/0229-majority-element-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sarthakgupta05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Sarthakgupta05/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Sarthakgupta05/Leetcode/tree/master/0018-4sum) |
 | [0229-majority-element-ii](https://github.com/Sarthakgupta05/Leetcode/tree/master/0229-majority-element-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sarthakgupta05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -84,4 +86,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Sarthakgupta05/Leetcode/tree/master/0229-majority-element-ii) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sarthakgupta05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sarthakgupta05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
