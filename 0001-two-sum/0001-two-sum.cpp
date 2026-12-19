@@ -5,10 +5,10 @@ public:
 
         for(int i=0;i<nums.size();i++){
             int rem=target-nums[i];
-            if(map[rem]){
-                return {map[rem]-1,i};
+            if(map.find(rem) != map.end()){
+                return {map[rem],i};
             }
-            map[nums[i]]=i+1;
+            map[nums[i]]=i;
         }
         return {};
         
