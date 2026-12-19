@@ -9,7 +9,6 @@ public:
             i++;
             l=a.size();
         }
-        if(a==s)return true;
-        else return false;        
+        return a == s;     
     }
 };
